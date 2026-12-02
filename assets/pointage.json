@@ -1,0 +1,78 @@
+
+[
+  {
+    "type": "header",
+    "version": "5.2.1",
+    "comment": "Export to JSON"
+  },
+  {
+    "type": "database",
+    "name": "integrationdb"
+  },
+  {
+    "type": "table",
+    "name": "utilisateur",
+    "database": "integrationdb",
+    "data": [
+      {
+        "id": "1",
+        "nom": "Yaakoubi",
+        "prenom": "Syrine",
+        "poste": "Développeuse"
+      },
+      {
+        "id": "2",
+        "nom": "Ben Ali",
+        "prenom": "Ahmed",
+        "poste": "Technicien"
+      },
+      {
+        "id": "3",
+        "nom": "Trabelsi",
+        "prenom": "Amira",
+        "poste": "Responsable"
+      },
+      {
+        "id": "4",
+        "nom": "Mansouri",
+        "prenom": "Youssef",
+        "poste": "Agent de terrain"
+      }
+    ]
+  },
+  {
+    "type": "table",
+    "name": "pointage",
+    "database": "integrationdb",
+    "data": [
+      {
+        "id": "1",
+        "date": "2026-12-02",
+        "heure_debut": "08:15:00",
+        "heure_fin": "17:00:00",
+        "utilisateur_id": "1"
+      },
+      {
+        "id": "2",
+        "date": "2026-12-02",
+        "heure_debut": "07:55:00",
+        "heure_fin": "16:30:00",
+        "utilisateur_id": "2"
+      },
+      {
+        "id": "3",
+        "date": "2026-12-02",
+        "heure_debut": "08:25:00",
+        "heure_fin": "17:15:00",
+        "utilisateur_id": "3"
+      },
+      {
+        "id": "4",
+        "date": "2026-12-02",
+        "heure_debut": "08:05:00",
+        "heure_fin": "16:45:00",
+        "utilisateur_id": "4"
+      }
+    ]
+  }
+]
